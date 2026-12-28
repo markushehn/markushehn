@@ -1,4 +1,4 @@
-### Hi, I'm Dr.-Ing. Markus Hehn (`@dr-mh`) 👋
+### Hi, I'm Dr.-Ing. Markus Hehn (`@markushehn`) 👋
 
 I am a **Hardware, Software and Signal Processing Developer** based in the Nuremberg/Erlangen area (Germany), focusing on **FPGA design, embedded systems, robotic systems, and signal processing**. 
 
