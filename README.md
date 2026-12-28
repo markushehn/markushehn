@@ -1,6 +1,6 @@
 ### Hi, I'm Dr.-Ing. Markus Hehn (`@dr-mh`) 👋
 
-I am a **Hardware and Embedded Software Developer** based in the Nuremberg/Erlangen area (Germany), focusing on **FPGA design, embedded systems, RF engineering, and signal processing**. 
+I am a **Hardware, Software and Signal Processing Developer** based in the Nuremberg/Erlangen area (Germany), focusing on **FPGA design, embedded systems, robotic systems, and signal processing**. 
 
 Previously, I earned my Ph.D. (Dr.-Ing.) at Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), working on high-precision indoor localization and navigation systems.
 
