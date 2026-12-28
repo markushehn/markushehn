@@ -5,7 +5,7 @@ I am a **Hardware, Software and Signal Processing Developer** based in the Nurem
 Previously, I earned my Ph.D. (Dr.-Ing.) at Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), working on high-precision indoor localization and navigation systems.
 
 #### 🔧 Featured Projects
-* **[C++ Serial Library](https://github.com/markushehn/serial)** – Lightweight C++ library for reliable serial (UART/RS-232) communication in embedded and desktop environments. *(Hier einfach noch deinen exakten Repo-Namen einsetzen)*
+* **[C++ Serial Library](https://github.com/markushehn/serial)** – Lightweight C++ library for reliable serial (UART/RS-232) communication in embedded and desktop environments.
 
 #### 📫 Connect & Publications
 * **LinkedIn:** [Dr.-Ing. Markus Hehn](https://www.linkedin.com/in/markus-hehn-479a89142/)
